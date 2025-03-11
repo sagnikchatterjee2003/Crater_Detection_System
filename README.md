@@ -13,6 +13,4 @@ F2-Score:  0.9146<br>
 
 <h3>Testing</h3>
 
-
-
 ![output](https://github.com/user-attachments/assets/4d193ece-89b7-4f7d-878a-0a600b62c5ef)
