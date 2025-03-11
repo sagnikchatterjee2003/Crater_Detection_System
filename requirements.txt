@@ -1,0 +1,4 @@
+pip install ultralytics
+pip uninstall torch torchvision torchaudio
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+pip install opencv-python pillow pyttsx3
