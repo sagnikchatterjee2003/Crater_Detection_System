@@ -11,7 +11,7 @@ Recall:    0.9071<br>
 F1-Score:  0.9260<br>
 F2-Score:  0.9146<br>
 
-<h3>RECOMENDED PYTHON VERSION: </h3> 3.9.13
+<h3>RECOMENDED PYTHON VERSION: </h3>3.9.13
 
 <h3>Testing</h3>
 
