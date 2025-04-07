@@ -1,7 +1,0 @@
-path: C:/Projects/Crater_Detection/dataset
-train: C:/Projects/Crater_Detection/dataset/train/images
-val: C:/Projects/Crater_Detection/dataset/valid/images
-test: C:/Projects/Crater_Detection/dataset/test/images
-
-nc: 3
-names: ['Boulder', 'Crater', 'Plain surface']
